@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git checkout:*)",
+      "Bash(node scripts/diagnosticar-duplicados.js:*)",
+      "Bash(node scripts/crear-tabla-pedidos.js:*)",
+      "Bash(npm install:*)",
+      "Bash(git add:*)",
+      "Bash(npm uninstall:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
